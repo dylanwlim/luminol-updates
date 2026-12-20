@@ -68,9 +68,9 @@ Use **Reset** or **Control + Option + Command + 0** (top-row zero) to clear brig
 1. Manually download and install **1.6.1 or later once**, quitting the old copy first. Approve macOS permissions for the exact installed app when required.
 2. For subsequent releases, choose **Check for Updates** from the star menu or About, then **Install & Relaunch** when offered. Display preferences, shortcut and interval are retained; clicking never starts on launch.
 
-Version 1.6.1 uses independently signed manifests in [channels/v2](channels/v2). Both the manifest and exact ZIP must verify against its pinned public key. Only newer builds can install. The public key is `zyovtSprgraUVqtJKL2dEfm2djuTUGHPvzZOUvW/CWI=`; no private key is included. An up-to-date result means no newer build is currently published on that channel. GitHub CDN propagation may briefly delay discovery.
+Versions 1.6.1 and later use independently signed manifests in [channels/v2](channels/v2). Both the manifest and exact ZIP must verify against its pinned public key. Only newer builds can install. The public key is `zyovtSprgraUVqtJKL2dEfm2djuTUGHPvzZOUvW/CWI=`; no private key is included. An up-to-date result means no newer build is currently published on that channel. GitHub CDN propagation may briefly delay discovery.
 
-The original `/releases/latest` feeds remain at 1.5.4 for old-key installations. They do not deliver 1.6.1. Historical releases and their assets remain unchanged. The old signing-key loss is why this one manual trust transition is required, including for 1.6.0 users.
+The original `/releases/latest` feeds remain at 1.5.4 for old-key installations. They do not deliver 1.6.1 or later. Historical releases and their assets remain unchanged. The old signing-key loss is why this one manual trust transition is required, including for 1.6.0 users.
 
 **macOS approval remains separate:** an unsigned replacement may need launch approval and renewed click-control/Full Disk Access. Future Apple-signed releases may also require approval when identity changes. Keep Gatekeeper and quarantine enabled; managed Macs may prohibit unsigned software. This channel does not promise unattended acceptance on every Mac.
 
