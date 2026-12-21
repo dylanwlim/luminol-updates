@@ -4,7 +4,9 @@
 
 Native display, pointer and click controls for Mac.
 
-**[Download Luminol 1.6.2](https://github.com/dylanwlim/luminol-updates/releases/tag/v1.6.2)** · [All releases](https://github.com/dylanwlim/luminol-updates/releases) · [Historical stable 1.5.4](https://github.com/dylanwlim/luminol-updates/releases/latest)
+**[Download Luminol 1.6.2 (Pre-release, v2 update channel)](https://github.com/dylanwlim/luminol-updates/releases/tag/v1.6.2)** · [Latest stable 1.5.4](https://github.com/dylanwlim/luminol-updates/releases/latest) · [All releases](https://github.com/dylanwlim/luminol-updates/releases)
+
+**Which release to install:** GitHub's "Latest" release points to **1.5.4** (the last Apple Development-signed stable build on the original update channel). **1.6.2** is published as a pre-release because it is unsigned (ad-hoc hardened) and uses the replacement v2 update channel; install 1.6.2 for the newest fixes and future in-app updates.
 
 ## Install once to enable future updates
 
